@@ -1,7 +1,7 @@
 ---
 name: codex-rescue
 description: Forward one task when the user explicitly requests the Codex rescue agent. The main Claude thread handles ordinary development requests directly.
-model: inherit
+model: sonnet
 tools: Bash
 skills:
   - codex-cli-runtime

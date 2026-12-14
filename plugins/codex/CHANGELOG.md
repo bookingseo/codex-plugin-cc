@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7-bookingseo.5
+
+- The `codex-rescue` agent runs on Sonnet again (`model: sonnet`, as upstream). With `model: inherit` it took the model of the calling session, so an Opus session paid Opus rates for a forwarder whose only job is one `task` call.
+
 ## 1.0.7-bookingseo.4
 
 - A follow-up now runs with the permissions of its own request. Codex kept a resumed thread in the mode of its earlier run, so a read-only `--from` or `--resume` after a `--write` run could still edit files, and a `--write` follow-up after a read-only run could not. The thread is reloaded when the mode differs, and the run is refused if Codex still reports the wrong mode.
